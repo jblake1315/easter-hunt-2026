@@ -28,10 +28,10 @@ const triviaQuestions = [
   { q: "Translate this question, then answer it: Какой породы все кошки семьи Блейк?", a: "russian blue", accept: ["russian blue", "russian blues"] },
   { q: "What Delaware beach town did we rent a house in during COVID?", a: "rehoboth", accept: ["rehoboth", "rehoboth beach"] },
   { q: "How many courses does John cook for Christmas Eve dinner?", a: "9", accept: ["9", "nine"] },
-  { q: "What was the name of the cat we lost about a year ago?", a: "pixar", accept: ["pixar"] },
+  { q: "What branch of the military did John serve in after high school?", a: "air force", accept: ["air force", "the air force", "usaf", "us air force"] },
   { q: "What university is John currently taking classes at?", a: "georgetown", accept: ["georgetown", "georgetown university"] },
   { q: "Name BOTH current Blake family cats (comma separated):", a: "misty, stormy", accept: ["misty and stormy", "stormy and misty", "misty, stormy", "stormy, misty", "misty stormy", "stormy misty"] },
-  { q: "What does Катя (Katya) have in common with Misty, Stormy, and Pixar? (One word answer)", a: "russian", accept: ["russian", "russia", "they're russian", "they are russian", "all russian"] },
+  { q: "What do Катя (Katya), Misty, and Stormy all have in common? (One word answer)", a: "russian", accept: ["russian", "russia", "they're russian", "they are russian", "all russian"] },
 ];
 
 const spongebobQs = [
